@@ -1,0 +1,34 @@
+{
+  "name": "enchanted-bloom-valley",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm install && vite --open",
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build --mode single --outDir dist-single",
+    "preview": "vite preview"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/great-vibes": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/postprocessing": "^2.19.1",
+    "gsap": "^3.15.1",
+    "postprocessing": "^6.39.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "private": true,
+  "type": "module"
+}

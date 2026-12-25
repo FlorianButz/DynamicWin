@@ -1,0 +1,193 @@
+{
+ "width": 2048,
+ "height": 1536,
+ "sprites": [
+  {
+   "name": "poppy_peach",
+   "kind": "plant",
+   "species": "poppy",
+   "x": 1282,
+   "y": 0,
+   "w": 366,
+   "h": 560,
+   "ax": 0.2623,
+   "ay": 0.0
+  },
+  {
+   "name": "poppy_crimson",
+   "kind": "plant",
+   "species": "poppy",
+   "x": 359,
+   "y": 606,
+   "w": 379,
+   "h": 480,
+   "ax": 0.0963,
+   "ay": 0.0
+  },
+  {
+   "name": "bud_peach",
+   "kind": "plant",
+   "species": "poppybud",
+   "x": 744,
+   "y": 606,
+   "w": 334,
+   "h": 470,
+   "ax": 0.3788,
+   "ay": 0.0
+  },
+  {
+   "name": "bud_scarlet",
+   "kind": "plant",
+   "species": "poppybud",
+   "x": 1654,
+   "y": 0,
+   "w": 351,
+   "h": 560,
+   "ax": 0.4231,
+   "ay": 0.0
+  },
+  {
+   "name": "bud_cosmos",
+   "kind": "plant",
+   "species": "cosmosbud",
+   "x": 0,
+   "y": 606,
+   "w": 353,
+   "h": 560,
+   "ax": 0.3499,
+   "ay": 0.0
+  },
+  {
+   "name": "poppy_coral",
+   "kind": "head",
+   "species": "poppy",
+   "x": 878,
+   "y": 1172,
+   "w": 300,
+   "h": 214,
+   "ax": 0.625,
+   "ay": 0.0093
+  },
+  {
+   "name": "poppy_crimson_gold",
+   "kind": "head",
+   "species": "poppy",
+   "x": 1084,
+   "y": 606,
+   "w": 300,
+   "h": 288,
+   "ax": 0.7217,
+   "ay": 0.0104
+  },
+  {
+   "name": "poppy_red",
+   "kind": "head",
+   "species": "poppy",
+   "x": 286,
+   "y": 1172,
+   "w": 300,
+   "h": 223,
+   "ax": 0.3217,
+   "ay": 0.009
+  },
+  {
+   "name": "bud_poppy_coral",
+   "kind": "head",
+   "species": "poppybud",
+   "x": 1390,
+   "y": 606,
+   "w": 211,
+   "h": 260,
+   "ax": 0.1019,
+   "ay": 0.0654
+  },
+  {
+   "name": "cosmos_pink",
+   "kind": "head",
+   "species": "cosmos",
+   "x": 1184,
+   "y": 1172,
+   "w": 280,
+   "h": 203,
+   "ax": 0.5,
+   "ay": 0.5
+  },
+  {
+   "name": "cosmos_magenta",
+   "kind": "head",
+   "species": "cosmos",
+   "x": 0,
+   "y": 1172,
+   "w": 280,
+   "h": 240,
+   "ax": 0.5,
+   "ay": 0.5
+  },
+  {
+   "name": "cosmos_white",
+   "kind": "head",
+   "species": "cosmos",
+   "x": 592,
+   "y": 1172,
+   "w": 280,
+   "h": 215,
+   "ax": 0.5,
+   "ay": 0.5
+  },
+  {
+   "name": "cosmos_lavender",
+   "kind": "head",
+   "species": "cosmos",
+   "x": 1607,
+   "y": 606,
+   "w": 280,
+   "h": 246,
+   "ax": 0.5,
+   "ay": 0.5
+  },
+  {
+   "name": "leaf_poppy",
+   "kind": "leaf",
+   "species": "leaf",
+   "x": 0,
+   "y": 0,
+   "w": 325,
+   "h": 600,
+   "ax": 0.5546,
+   "ay": 0.0
+  },
+  {
+   "name": "leaf_stem",
+   "kind": "leaf",
+   "species": "leaf",
+   "x": 331,
+   "y": 0,
+   "w": 306,
+   "h": 600,
+   "ax": 0.5352,
+   "ay": 0.0
+  },
+  {
+   "name": "leaf_broad",
+   "kind": "leaf",
+   "species": "leaf",
+   "x": 643,
+   "y": 0,
+   "w": 308,
+   "h": 600,
+   "ax": 0.5212,
+   "ay": 0.0
+  },
+  {
+   "name": "leaf_cosmos",
+   "kind": "leaf",
+   "species": "leaf",
+   "x": 957,
+   "y": 0,
+   "w": 319,
+   "h": 600,
+   "ax": 0.4042,
+   "ay": 0.0
+  }
+ ]
+}
